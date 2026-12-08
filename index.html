@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Number Guessing Game</title>
+    <link rel = "stylesheet" href = "style.css">
+    <!-- <script type = "module" src = "script.js"></script> -->
+</head>
+<body>
+    <div id = "box">
+        <main>
+            <h1>Guess the Number</h1>
+            <p id = "txt">I'm thinking of a number between 1 and 100</p>
+            <input type="number" step = "1" required id="guess" placeholder="Enter your guess"><br>
+            <p class="ac">Attempts Used: <span id = "randd"></span></p>
+            <p class = "ac">Attempts Left: <span id = "lft"></span></p>
+            <button onclick="getInputValue()" type="button" id="check">Check</button><br>
+            <!-- <input id = "za" type="text" value="Completely locked" disabled> -->
+            <textarea id = "za" disabled>></textarea><br>
+            <script src="script.js"></script>
+            <button type="button" id = "agn" hidden>Play Again</button>
+        </main>
+    </div>
+</body>
+
+</html>

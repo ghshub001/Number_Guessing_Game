@@ -1,0 +1,46 @@
+body{
+    background-color:#090979;
+    background-image:url(background-1143869_1280-1024x681.jpg)
+}
+#box{
+    background-color:#090979;
+    width:60%;
+    margin-top:200px;
+    margin-bottom:50px;
+    margin-left:auto;
+    margin-right:auto;
+    padding: 10px 20px 30px 40px;
+}
+#guess {
+    width: 220px;
+    margin-left:38%;
+    margin-right:auto;
+    text-align:center;
+}
+h1 {
+    text-align:center;
+    color:yellow;
+}
+#txt {
+    text-align:center;
+    color:crimson;
+}
+#check {
+    margin-left:400px;
+    margin-top:5px;
+    width:85px;
+}
+.ac {
+    text-align:center;
+    color:purple;
+}
+#za{
+    width:220px;
+    height:60px;
+    margin-left:38%;
+    margin-top:10px;
+    text-align:center;
+}
+#agn{
+    margin-left:47%;
+}
